@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - Elite Skills Academy</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top py-4 bg-white shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-graduation-cap me-2"></i>Elite Skills
+            </a>
+            <div class="ms-auto">
+                <a href="#" class="text-decoration-none text-muted small me-3"><i class="fas fa-lock me-1"></i> Secure
+                    Checkout</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Checkout Content -->
+    <div class="container py-5 mt-5">
+        <div class="row g-5">
+            <!-- Order Summary -->
+            <div class="col-md-5 col-lg-4 order-md-last">
+                <h4 class="d-flex justify-content-between align-items-center mb-3">
+                    <span class="text-primary fw-bold">Order Summary</span>
+                    <span class="badge bg-primary rounded-pill">1</span>
+                </h4>
+                <ul class="list-group mb-3 shadow-sm border-0">
+                    <li class="list-group-item d-flex justify-content-between lh-sm border-0 py-3">
+                        <div class="d-flex align-items-center">
+                            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?ixlib=rb-1.2.1&auto=format&fit=crop&w=100&q=80"
+                                class="rounded me-3" width="60">
+                            <div>
+                                <h6 class="my-0 small fw-bold">Web Dev Bootcamp</h6>
+                                <small class="text-muted">Lifetime Access</small>
+                            </div>
+                        </div>
+                        <span class="text-muted">$49.99</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between bg-light border-0 py-3">
+                        <div class="text-success">
+                            <h6 class="my-0 small">Promo code</h6>
+                            <small>EXAMPLECODE</small>
+                        </div>
+                        <span class="text-success">−$5.00</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between border-0 py-3 fw-bold bg-light">
+                        <span>Total (USD)</span>
+                        <span>$44.99</span>
+                    </li>
+                </ul>
+
+                <form class="card p-2 border-0 shadow-sm">
+                    <div class="input-group">
+                        <input type="text" class="form-control border-0 bg-light" placeholder="Promo code">
+                        <button type="submit" class="btn btn-secondary">Redeem</button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Billing Details -->
+            <div class="col-md-7 col-lg-8">
+                <h4 class="mb-3 fw-bold">Billing Address</h4>
+                <form class="needs-validation" novalidate action="payment-success.html">
+                    <div class="row g-3">
+                        <div class="col-sm-6">
+                            <label for="firstName" class="form-label small fw-bold">First name</label>
+                            <input type="text" class="form-control bg-light border-0 py-2" id="firstName" placeholder=""
+                                value="" required>
+                            <div class="invalid-feedback">
+                                Valid first name is required.
+                            </div>
+                        </div>
+
+                        <div class="col-sm-6">
+                            <label for="lastName" class="form-label small fw-bold">Last name</label>
+                            <input type="text" class="form-control bg-light border-0 py-2" id="lastName" placeholder=""
+                                value="" required>
+                            <div class="invalid-feedback">
+                                Valid last name is required.
+                            </div>
+                        </div>
+
+                        <div class="col-12">
+                            <label for="email" class="form-label small fw-bold">Email</label>
+                            <input type="email" class="form-control bg-light border-0 py-2" id="email"
+                                placeholder="you@example.com">
+                            <div class="invalid-feedback">
+                                Please enter a valid email address for shipping updates.
+                            </div>
+                        </div>
+
+                        <div class="col-12">
+                            <label for="address" class="form-label small fw-bold">Address</label>
+                            <input type="text" class="form-control bg-light border-0 py-2" id="address"
+                                placeholder="1234 Main St" required>
+                            <div class="invalid-feedback">
+                                Please enter your shipping address.
+                            </div>
+                        </div>
+
+                        <div class="col-md-5">
+                            <label for="country" class="form-label small fw-bold">Country</label>
+                            <select class="form-select bg-light border-0 py-2" id="country" required>
+                                <option value="">Choose...</option>
+                                <option>United States</option>
+                            </select>
+                            <div class="invalid-feedback">
+                                Please select a valid country.
+                            </div>
+                        </div>
+
+                        <div class="col-md-4">
+                            <label for="state" class="form-label small fw-bold">State</label>
+                            <select class="form-select bg-light border-0 py-2" id="state" required>
+                                <option value="">Choose...</option>
+                                <option>California</option>
+                            </select>
+                            <div class="invalid-feedback">
+                                Please provide a valid state.
+                            </div>
+                        </div>
+
+                        <div class="col-md-3">
+                            <label for="zip" class="form-label small fw-bold">Zip</label>
+                            <input type="text" class="form-control bg-light border-0 py-2" id="zip" placeholder=""
+                                required>
+                            <div class="invalid-feedback">
+                                Zip code required.
+                            </div>
+                        </div>
+                    </div>
+
+                    <hr class="my-4">
+
+                    <h4 class="mb-3 fw-bold">Payment</h4>
+
+                    <div class="my-3">
+                        <div class="form-check">
+                            <input id="credit" name="paymentMethod" type="radio" class="form-check-input" checked
+                                required>
+                            <label class="form-check-label" for="credit">Credit card</label>
+                        </div>
+                        <div class="form-check">
+                            <input id="debit" name="paymentMethod" type="radio" class="form-check-input" required>
+                            <label class="form-check-label" for="debit">Debit card</label>
+                        </div>
+                        <div class="form-check">
+                            <input id="paypal" name="paymentMethod" type="radio" class="form-check-input" required>
+                            <label class="form-check-label" for="paypal">PayPal</label>
+                        </div>
+                    </div>
+
+                    <div class="row gy-3">
+                        <div class="col-md-6">
+                            <label for="cc-name" class="form-label small fw-bold">Name on card</label>
+                            <input type="text" class="form-control bg-light border-0 py-2" id="cc-name" placeholder=""
+                                required>
+                            <small class="text-muted">Full name as displayed on card</small>
+                            <div class="invalid-feedback">
+                                Name on card is required
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label for="cc-number" class="form-label small fw-bold">Credit card number</label>
+                            <input type="text" class="form-control bg-light border-0 py-2" id="cc-number" placeholder=""
+                                required>
+                            <div class="invalid-feedback">
+                                Credit card number is required
+                            </div>
+                        </div>
+
+                        <div class="col-md-3">
+                            <label for="cc-expiration" class="form-label small fw-bold">Expiration</label>
+                            <input type="text" class="form-control bg-light border-0 py-2" id="cc-expiration"
+                                placeholder="" required>
+                            <div class="invalid-feedback">
+                                Expiration date required
+                            </div>
+                        </div>
+
+                        <div class="col-md-3">
+                            <label for="cc-cvv" class="form-label small fw-bold">CVV</label>
+                            <input type="text" class="form-control bg-light border-0 py-2" id="cc-cvv" placeholder=""
+                                required>
+                            <div class="invalid-feedback">
+                                Security code required
+                            </div>
+                        </div>
+                    </div>
+
+                    <hr class="my-4">
+
+                    <button class="premium-btn w-100 btn-lg mb-3" type="submit">Complete Payment</button>
+                    <div class="text-center">
+                        <a href="payment-failure.html" class="text-secondary small text-decoration-underline">Simulate
+                            Failed Payment (Demo)</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/script.js"></script>
+    <script>
+        // Example starter JavaScript for disabling form submissions if there are invalid fields
+        (function () {
+            'use strict'
+            var forms = document.querySelectorAll('.needs-validation')
+            Array.prototype.slice.call(forms)
+                .forEach(function (form) {
+                    form.addEventListener('submit', function (event) {
+                        if (!form.checkValidity()) {
+                            event.preventDefault()
+                            event.stopPropagation()
+                        }
+                        form.classList.add('was-validated')
+                    }, false)
+                })
+        })()
+    </script>
+</body>
+
+</html>
